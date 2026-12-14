@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="1100" height="700">
+<defs>
+<linearGradient id="r" x1="0.12" y1=".2" x2=".55" y2="1"><stop stop-color="#ffbc43"/><stop offset=".21" stop-color="#ff5027"/><stop offset=".52" stop-color="#f62723"/><stop offset=".82" stop-color="#dc122e"/><stop offset="1" stop-color="#910e42"/></linearGradient>
+<linearGradient id="g" x1="0" y1="1" x2="0.86" y2=".05"><stop stop-color="#b50b3d"/><stop offset=".37" stop-color="#fa2129"/><stop offset=".66" stop-color="#ff4b15"/><stop offset=".83" stop-color="#ff9937"/><stop offset="1" stop-color="#ffefb0"/></linearGradient>
+<linearGradient id="g2" x1=".05" y1=".5" x2=".95" y2=".43"><stop stop-color="#c3053a"/><stop offset=".5" stop-color="#fb211d"/><stop offset=".88" stop-color="#ff6238"/><stop offset="1" stop-color="#ffb654"/></linearGradient>
+<linearGradient id="f" x1=".2" y1=".11" x2=".93" y2=".88"><stop stop-color="#ffeb99"/><stop offset=".22" stop-color="#ff6622"/><stop offset=".51" stop-color="#ed1630"/><stop offset=".88" stop-color="#c71048"/><stop offset="1" stop-color="#fd5032"/></linearGradient>
+<linearGradient id="w" x1=".2" y1="0" x2=".12" y2=".99"><stop stop-color="#ffecc2"/><stop offset=".45" stop-color="#fffff2"/><stop offset="1" stop-color="#ffad9e"/></linearGradient>
+<linearGradient id="d" x1=".2" y1=".1" x2=".65" y2=".94"><stop stop-color="#7b1645"/><stop offset=".75" stop-color="#260f3b"/><stop offset="1" stop-color="#371445"/></linearGradient>
+</defs>
+<g transform="rotate(-6 550 360)">
+<!-- Long silk double tail -->
+<path fill="url(#g)" d="M575 387 C665 402 701 333 745 265 C798 181 877 206 935 136 C924 180 914 201 887 224 C914 214 944 197 951 184 Q954 237 891 260 Q939 254 984 221 C976 302 869 343 773 343 C858 344 871 334 891 330 Q812 380 746 376 Q670 367 605 423Z"/>
+<path fill="#ff8764" opacity=".7" d="M637 394 C699 364 723 273 785 239 C836 209 879 220 921 167 C881 240 823 222 790 256 C745 290 698 375 637 394"/>
+<path fill="#fff3b7" d="M716 324 Q766 221 824 212 Q899 190 936 133 C921 192 869 206 828 218 Q765 232 716 324 M830 278 Q933 254 983 216 Q978 254 933 298 Q950 276 951 262 L915 281 Q930 258 942 253Z"/>
+<path fill="#f01e21" d="M679 379 Q784 303 821 298 Q886 292 932 261 Q881 304 822 311 Q764 314 679 379"/>
+<path fill="#b30d43" d="M622 427 C790 282 837 468 1012 445 C951 476 907 476 868 463 Q899 471 931 511 C793 469 739 393 622 427Z"/>
+<path fill="url(#g2)" d="M606 399 C751 325 769 303 878 343 Q986 386 1042 335 Q1014 384 936 393 L982 409 Q899 436 807 398 Q887 440 925 443 C833 476 739 370 665 419 L616 434Z"/>
+<path fill="#fff5d3" d="M738 361 Q806 316 879 347 Q973 382 1041 335 Q1024 355 1004 369 L1011 358 Q973 390 896 365 Q812 336 738 361"/>
+<path fill="url(#f)" d="M614 411 C695 391 743 439 811 490 Q894 565 986 522 Q956 556 874 566 L931 577 Q900 596 836 580 L851 602 Q829 600 789 574 Q721 537 697 472 Q680 444 619 430Z"/>
+<path fill="#ffd07d" d="M692 442 Q740 449 799 507 Q865 568 958 538 Q887 570 842 548 Q772 516 749 487Z"/>
+<path fill="#fff9e9" d="M805 511 C852 544 918 549 986 522 Q958 546 921 553 L945 540 Q870 561 805 511M842 555 L915 576 Q852 574 842 555"/>
+<!-- Dorsal fin -->
+<path fill="url(#r)" d="M332 300 C399 285 410 213 500 184 Q571 162 592 136 C612 207 552 217 557 248 Q596 225 614 211 Q601 261 535 300Z"/>
+<path fill="#ffda80" d="M388 268 Q414 208 492 183 Q558 164 591 136 Q572 170 508 186 Q445 202 388 268"/>
+<path fill="#ffb957" d="M436 264 L516 194 L459 259 M488 259 L547 206 L512 262"/>
+<!-- Pelvic -->
+<path fill="url(#f)" d="M401 438 C403 488 435 544 490 550 L485 532 L527 546 Q497 520 473 450Z"/>
+<path fill="#ffd8bd" d="M439 489 L494 531 Q456 524 439 489"/>
+<!-- body -->
+<path d="M253 335 C313 264 392 218 488 246 C567 267 569 344 667 380 Q696 402 653 436 C609 457 563 432 506 465 Q398 536 292 440 Q253 406 259 381 Q250 372 232 365 Q250 353 246 345Z" fill="url(#r)"/>
+<path fill="#a61144" d="M444 473 Q488 448 536 444 Q605 436 651 417 L663 432 Q630 449 551 449 Q491 474 464 486 L420 485Z"/>
+<path fill="url(#w)" d="M232 365 Q261 350 273 376 Q284 386 310 390 Q350 407 379 364 Q401 405 434 397 C490 383 477 340 508 337 Q542 330 546 305 Q582 330 605 363 Q582 370 566 377 Q571 441 524 450 Q465 494 424 494 Q314 492 258 393 L260 385Z"/>
+<path fill="#f73c31" d="M369 427 Q424 412 437 433 Q489 439 480 403 Q494 366 521 378 Q558 400 549 430 Q526 468 465 480 Q404 490 369 427"/>
+<path fill="#ef2b23" d="M565 381 Q582 365 607 359 L659 381 Q635 421 569 410Z"/>
+<path fill="#921841" opacity=".76" d="M346 305 C390 293 406 364 380 395 Q362 421 332 412 Q384 404 380 347 Q378 312 346 305"/>
+<path fill="#ffbb40" d="M259 331 Q355 219 477 245 Q539 253 560 289 Q528 262 479 257 Q390 244 355 285 Q299 286 259 331"/>
+<path fill="#fff6ca" d="M310 293 Q349 255 427 241 Q374 252 359 279 Q337 291 310 293 M397 273 Q435 253 462 263 Q429 281 397 273"/>
+<ellipse cx="313" cy="332" rx="23.2" ry="24.6" fill="#fc872a"/>
+<ellipse cx="315" cy="332" rx="18.8" ry="20" fill="url(#d)"/>
+<circle cx="309" cy="326" r="7.5" fill="#ffffe9"/>
+<circle cx="322" cy="343" r="3.75" fill="#ffbc7a"/>
+<path fill="#fffbd3" d="M277 347 Q285 350 287 338 Q296 333 290 324 Q303 355 276 352Z"/>
+<path fill="#ae2242" d="M232 365 Q249 364 261 371 Q273 379 288 371 Q278 385 258 377Z"/>
+<path fill="url(#g2)" d="M371 384 Q427 362 456 415 Q478 474 540 499 Q482 500 464 482 L460 496 Q388 481 371 384Z"/>
+<path fill="#ffc951" d="M378 396 Q421 449 475 481 Q413 459 378 396 M394 385 Q424 375 469 458 Q438 405 394 385"/>
+<g fill="#ffe97d">
+<path d="M441 291 Q484 313 471 333 Q496 300 441 291 M434 330 Q472 346 451 368 Q482 345 434 330 M483 270 Q522 282 508 310 Q537 280 483 270"/>
+<ellipse cx="416" cy="302" rx="9" ry="5" transform="rotate(21 416 302)"/><circle cx="446" cy="305" r="5"/><circle cx="497" cy="317" r="7"/><circle cx="425" cy="339" r="6"/><circle cx="409" cy="317" r="4"/><circle cx="542" cy="359" r="5"/><circle cx="566" cy="354" r="9"/><circle cx="575" cy="385" r="4"/><circle cx="555" cy="286" r="5"/><circle cx="580" cy="388" r="5"/><circle cx="399" cy="274" r="6.6"/><circle cx="636" cy="405" r="7"/><circle cx="729" cy="333" r="8"/><circle cx="745" cy="318" r="4"/><circle cx="746" cy="376" r="9"/><circle cx="781" cy="528" r="10"/>
+</g>
+</g>
+</svg>
